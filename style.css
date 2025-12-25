@@ -1,0 +1,31 @@
+ body {
+      background: linear-gradient(to top right , #C68EFD,#E9A5F1,#FED2E2);
+      display: flex;
+      justify-content: center; 
+      align-items: center;     
+      height: 100vh;           
+      margin: 0;
+    }
+ table {
+      background-color: white;
+      padding: 20px;
+      border-collapse: collapse;
+      border-radius: 22px;
+     
+    }
+  img {
+      
+      object-fit: cover; 
+    }
+ input {
+      border: none;
+      outline: none;
+      margin-top: 20px;
+      width: 200px;
+    }
+.hadeel{
+  background-image: url(./3.jpg);
+  width: 200px;
+      height: 600px;
+      border-radius: 22px 0px 0px 22px; 
+}
